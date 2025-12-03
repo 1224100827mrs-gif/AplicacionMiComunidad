@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "174835617866",
+    "project_id": "mi-comunidad-utng",
+    "storage_bucket": "mi-comunidad-utng.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:174835617866:android:9e708e1f30659fe18296b3",
+        "android_client_info": {
+          "package_name": "mx.edu.utng.mrs.micomunidad"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3BXIb4_YvdBrAdIVJIFG8D07c8fqdAGk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:174835617866:android:865d9d752f145c468296b3",
+        "android_client_info": {
+          "package_name": "mx.edu.utng.mrs.mycomunidad"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3BXIb4_YvdBrAdIVJIFG8D07c8fqdAGk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
